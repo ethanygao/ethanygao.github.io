@@ -1,0 +1,6 @@
+@inproceedings{liu2026faithfulness,
+  title={On the Faithfulness of Visual Thinking: Measurement and Enhancement},
+  author={Zujing Liu and Junwen Pan and Qi She and Yuan Gao and Gui-Song Xia},
+  booktitle={Neural Information Processing Systems (NeurIPS)},
+  year={2026}
+}

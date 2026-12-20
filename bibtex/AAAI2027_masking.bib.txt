@@ -1,0 +1,6 @@
+@inproceedings{he2027masking,
+  title={Timestep-Aware Block Masking for Efficient Diffusion Model Inference},
+  author={Haodong He and Yuan Gao and Weizhong Zhang and Gui-Song Xia},
+  booktitle={AAAI Conference on Artificial Intelligence (AAAI)},
+  year={2027}
+}

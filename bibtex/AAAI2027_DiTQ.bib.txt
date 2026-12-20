@@ -1,0 +1,6 @@
+@inproceedings{wang2027ditq,
+  title={{DiTQ}: Timestep-Aware Rotation-Efficient Diffusion Transformers Quantization},
+  author={Guanru Wang and Yuan Gao and Weizhong Zhang and Jin-Gang Yu and Gui-Song Xia},
+  booktitle={AAAI Conference on Artificial Intelligence (AAAI)},
+  year={2027}
+}

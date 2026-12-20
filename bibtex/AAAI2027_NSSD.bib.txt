@@ -1,0 +1,6 @@
+@inproceedings{cui2027nssd,
+  title={{NSSD}: Noise Suppression for Sparse Soft-labels in Large-Scale Dataset Distillation},
+  author={Chenwei Cui and Yunxuan Xue and Qi She and Bo Xin and Gui-Song Xia and Yuan Gao},
+  booktitle={AAAI Conference on Artificial Intelligence (AAAI)},
+  year={2027}
+}
