@@ -45,49 +45,11 @@
     </item>
     
     <item>
-      <title></title>
-      <link>https://EthanYGao.github.io/post/2611papers/</link>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://EthanYGao.github.io/post/2611papers/</guid>
-      <description>&lt;p&gt;Three papers were accepted to &lt;font color=#0099ff&gt;AAAI 2027&lt;/font&gt;: &lt;a href=&#34;https://EthanYGao.github.io/publication/aaai27_nssd/&#34;&gt;NSSD&lt;/a&gt;, &lt;a href=&#34;https://EthanYGao.github.io/publication/aaai27_ditq/&#34;&gt;DiTQ&lt;/a&gt;, and &lt;a href=&#34;https://EthanYGao.github.io/publication/aaai27_masking/&#34;&gt;Timestep-Aware Block Masking&lt;/a&gt;.&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title></title>
-      <link>https://EthanYGao.github.io/post/2609papers/</link>
-      <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://EthanYGao.github.io/post/2609papers/</guid>
-      <description>&lt;p&gt;&lt;a href=&#34;https://EthanYGao.github.io/publication/neurips26_faithfulness/&#34;&gt;On the Faithfulness of Visual Thinking: Measurement and Enhancement&lt;/a&gt; was accepted to &lt;font color=#0099ff&gt;NeurIPS 2026&lt;/font&gt;.&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title></title>
-      <link>https://EthanYGao.github.io/post/2510papers/</link>
-      <pubDate>Thu, 18 Sep 2025 00:00:00 +0000</pubDate>
-      
-      <guid>https://EthanYGao.github.io/post/2510papers/</guid>
-      <description></description>
-    </item>
-    
-    <item>
       <title>Efficient Representativeness-Aware Coreset Selection.</title>
       <link>https://EthanYGao.github.io/publication/neurips25_efficient/</link>
       <pubDate>Thu, 18 Sep 2025 00:00:00 +0000</pubDate>
       
       <guid>https://EthanYGao.github.io/publication/neurips25_efficient/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title></title>
-      <link>https://EthanYGao.github.io/post/2509papers/</link>
-      <pubDate>Wed, 10 Sep 2025 00:00:00 +0000</pubDate>
-      
-      <guid>https://EthanYGao.github.io/post/2509papers/</guid>
       <description></description>
     </item>
     
@@ -101,29 +63,11 @@
     </item>
     
     <item>
-      <title></title>
-      <link>https://EthanYGao.github.io/post/2508papers/</link>
-      <pubDate>Tue, 05 Aug 2025 00:00:00 +0000</pubDate>
-      
-      <guid>https://EthanYGao.github.io/post/2508papers/</guid>
-      <description></description>
-    </item>
-    
-    <item>
       <title>Towards Human-Level 3D Relative Pose Estimation: Generalizable, Training-Free, with Single Reference.</title>
       <link>https://EthanYGao.github.io/publication/tpami25_towards/</link>
       <pubDate>Tue, 05 Aug 2025 00:00:00 +0000</pubDate>
       
       <guid>https://EthanYGao.github.io/publication/tpami25_towards/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title></title>
-      <link>https://EthanYGao.github.io/post/2507papers/</link>
-      <pubDate>Tue, 01 Jul 2025 00:00:00 +0000</pubDate>
-      
-      <guid>https://EthanYGao.github.io/post/2507papers/</guid>
       <description></description>
     </item>
     
@@ -142,6 +86,60 @@
       <pubDate>Fri, 02 May 2025 00:00:00 +0000</pubDate>
       
       <guid>https://EthanYGao.github.io/publication/acl25_bypass/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>DMTG: One-Shot Differentiable Multi-Task Grouping.</title>
+      <link>https://EthanYGao.github.io/publication/icml24_dmtg/</link>
+      <pubDate>Thu, 02 May 2024 00:00:00 +0000</pubDate>
+      
+      <guid>https://EthanYGao.github.io/publication/icml24_dmtg/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Efficient Denoising Diffusion via Probabilistic Masking.</title>
+      <link>https://EthanYGao.github.io/publication/icml24_efficient/</link>
+      <pubDate>Thu, 02 May 2024 00:00:00 +0000</pubDate>
+      
+      <guid>https://EthanYGao.github.io/publication/icml24_efficient/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Anchor-based Robust Finetuning of Vision-Language Models.</title>
+      <link>https://EthanYGao.github.io/publication/cvpr24_anchor/</link>
+      <pubDate>Wed, 28 Feb 2024 00:00:00 +0000</pubDate>
+      
+      <guid>https://EthanYGao.github.io/publication/cvpr24_anchor/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>DeMatch: Deep Decomposition of Motion Field for Two-View Correspondence Learning.</title>
+      <link>https://EthanYGao.github.io/publication/cvpr24_dematch/</link>
+      <pubDate>Tue, 27 Feb 2024 00:00:00 +0000</pubDate>
+      
+      <guid>https://EthanYGao.github.io/publication/cvpr24_dematch/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Aux-NAS: Exploiting Auxiliary Labels with Negligibly Extra Inference Cost.</title>
+      <link>https://EthanYGao.github.io/publication/iclr24/</link>
+      <pubDate>Sat, 20 Jan 2024 00:00:00 +0000</pubDate>
+      
+      <guid>https://EthanYGao.github.io/publication/iclr24/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Locality Preserving Refinement for Shape Matching with Functional Maps.</title>
+      <link>https://EthanYGao.github.io/publication/aaai24/</link>
+      <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
+      
+      <guid>https://EthanYGao.github.io/publication/aaai24/</guid>
       <description></description>
     </item>
     
